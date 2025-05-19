@@ -1,4 +1,4 @@
-# reusable-plougin-prep-release.yml
+# reusable-plugin-prep-release.yml
 
 This reusable workflow is used in plugins to prep a release.
 

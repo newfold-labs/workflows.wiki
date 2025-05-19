@@ -20,3 +20,11 @@ It does the following:
 - Commit the changes
 - Create a pull request to the target branch (main)
 - Write a summary to the workflow summary
+
+## Inputs
+
+- plugin-repo: The plugin repo.
+- plugin-target-branch: The base branch of the release PR, should typically be `main`.
+- plugin-source-branch: The branch to start the release branch from. Typically will be `develop`, for scheduled releases, but could potentially be a `hotfix` branch. 
+- level: the type of release: patch, minor, and major releases are supported (semver style versioning, thus in version `x.y.z`, `z` is the patch, `y` is a minor release and `x` is a major release.
+- php-file: This define a PHP file (relative to the repo root) that contains a PHP version constant that needs to be updated too.
